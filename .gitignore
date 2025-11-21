@@ -1,0 +1,21 @@
+# Nix build results
+result
+result-*
+
+# Nix development
+.direnv/
+.envrc
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Nix garbage
+*.drv
+*.narinfo
+
+QUICK_START.sh
